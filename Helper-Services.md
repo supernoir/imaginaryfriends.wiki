@@ -3,15 +3,15 @@
 
 
 - Books
--- Genre Tag Cloud - Random Picker
+- - Genre Tag Cloud Random Picker
 - Ensemble
--- Name Generator
--- Avatar Creator
--- Auto-Create Sibling
--- Test for Personality Types
+- - Name Generator
+- - Avatar Creator
+- - Auto-Create Sibling
+- - Test for Personality Types
 - Timeline
--- Random Date Picker
--- Suggest Current Event Type
--- Suggest Next Event
+- - Random Date Picker
+- - Suggest Current Event Type
+- - Suggest Next Event
 - Locations
---Suggest Location
+- - Suggest Location
