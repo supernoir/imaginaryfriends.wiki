@@ -1,5 +1,5 @@
 #Helper Services
-##These are domain-specific components that help User in the creative process
+##These are domain-specific components that help our user in the creative process
 
 - Books
    - Genre Tag Cloud Random Picker
